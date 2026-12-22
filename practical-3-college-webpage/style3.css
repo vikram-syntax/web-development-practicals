@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 30px 20px 15px;
+    text-align: center;
+    border-bottom: 4px solid #f59e0b;
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #dbeafe;
+    margin-bottom: 20px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    background-color: #f59e0b;
+    color: #111827;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.welcome-section {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #1e3a8a;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.welcome-section h2,
+.courses-section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.course-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course-box {
+    flex: 1;
+    min-width: 260px;
+    background-color: #ffffff;
+    border: 2px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.course-box h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+footer {
+    text-align: center;
+    background-color: #111827;
+    color: #d1d5db;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
